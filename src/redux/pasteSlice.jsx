@@ -26,7 +26,7 @@ export const pasteSlice = createSlice({
       toast.success("Paste Created Successfully")
     },
    updateToPaste: (state, action) => {
-  const updatedPaste = action.payload;  // ✅ this is the paste sent from Home.jsx
+  const updatedPaste = action.payload;  
   const index = state.pastes.findIndex((p) => p._id === updatedPaste._id);
 
   if (index >= 0) {
